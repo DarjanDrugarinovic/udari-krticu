@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Ikonica igre: krtica u rupi (nacrtana za ovaj projekat). -->
+  <ellipse cx="32" cy="54" rx="26" ry="8" fill="#2b1a10"/>
+  <path d="M14 54 V32 a18 18 0 0 1 36 0 V54 Z" fill="#7a4a26"/>
+  <circle cx="25" cy="30" r="5" fill="#fff"/><circle cx="39" cy="30" r="5" fill="#fff"/>
+  <circle cx="25" cy="31" r="2.4" fill="#000"/><circle cx="39" cy="31" r="2.4" fill="#000"/>
+  <circle cx="32" cy="39" r="4" fill="#ff8fa3"/>
+</svg>
